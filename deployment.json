@@ -1,5 +1,5 @@
 {
-  "source_commit": "ecd62247c5191c3af8f8967566bd4c4995815734",
+  "source_commit": "4e4cbdd17b8545cd32e8d0838a9ded0e5fd6df0b",
   "base_href": "/wearcast-web/",
   "url": "https://altair-research.github.io/wearcast-web/",
   "outfit_count": 683,
@@ -712,15 +712,15 @@
     "flutter.js": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
     "flutter_bootstrap.js": "c1b9f9a817d5c0182a3f4e21ba6637850b3cb2cb608102946216bd365e850ad7",
     "flutter_service_worker.js": "dbfbe64ae5be5b462abb97338eb9af783ed4ed57a8c73a53c2a44488a26f6416",
-    "hello/index.html": "96892dbfc90e47d4aeebaafe3e28e70d5e7a45c9a14e617a724bf73683b4abb7",
+    "hello/index.html": "a1ec456ae28b6a83d081678e5679bf487cb7c6872df4fba2c131d1a6e0704faf",
     "hello/style.css": "732676b4f2212232aef1b98cef8b57041f00adabec79b8407addfe4762aa7295",
     "icons/Icon-192.png": "62e6d44b6e40ae4ab4daf0e5a21a4ff14c6fd1f548f897d096a430572fc46b4e",
     "index.html": "0b1226aeddf6d45e7c3aaa42f862aa60a532a28a10c6d71eff7b9b058d7a3677",
-    "main.dart.js": "f9115341f81b3162eeca6585b96277ae288836d98c76d286cc09cfe1ed0cf343",
+    "main.dart.js": "89415cb09e426c195eddaecceac364fcc3aa981ce9e2143a033205b0253b99ca",
     "manifest.json": "224cbb12948ec156d69e21606efd3ab1b96823e8cd3edc0132e68cc54e464447",
     "privacy.html": "78d06d4a6521cd3ca191246f17076c276f7125607fd78d0883c9b1988b2b3d65",
     "style-study/additional.js": "b793cc2fde3bf69c692cccaed157855542ce071362b2acf10c27fce05b27db4f",
-    "style-study/deployment.json": "c0977b188118f79df7034baa813b0d9394ab711dc64318132b0a1a3a659e16cd",
+    "style-study/deployment.json": "b770de4014787459f55449b4336ce14365c72af602d9de29e574761e7dedc4e4",
     "style-study/images/men-fudge.webp": "4d2224032ca4223c3804493cb0a8dfb3413671ea5683ec4d0871e4dfea61e212",
     "style-study/images/men-nonno.webp": "c351537cfdfd0c03d5528a8e80623efaad4d28808dc6729fa633c9cb0ba69797",
     "style-study/images/men-office-fudge.webp": "024f21c02f25f29628fcc5183bcea3269b09d7466c4726b242732b8bb55d09e1",
@@ -746,6 +746,6 @@
     "style-study/images/women-street-fudge.webp": "2ed4953105de45e05119e581d26a74bc1a61b9a72cf5a37d303380145fdfe141",
     "style-study/images/women-street-gisele.webp": "d0ca8bfc1bb01945903f2b977a612d86a78bd09330dcd17cea4d04e068fe300c",
     "style-study/index.html": "136b02a0b215bd276a8ef404dea7ca8beef464e97f675b7e52bf174bb1b1096a",
-    "version.json": "3bb5526011c4adb5127a4ec45ad5ca6afcbfc7ead09a7ff40b6a87a3b61ccf22"
+    "version.json": "175f1baaea062ec80c3b96fb5fec874614e7e5e927b6dfb35730dc5327193161"
   }
 }
